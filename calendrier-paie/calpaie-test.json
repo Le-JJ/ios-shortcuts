@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "url": "https://dub.sh/calpaie11",
+  "changelog": [
+    "• Nouveau menu les 8 derniers jours avant la date prévue permettant d'avoir une information à jour",
+    "• Correction d'un bug affichant un nombre de jours restant nul ou négatif pour la paie de décembre avancée\n",
+    "Profitez-bien de la dernière version de votre raccourci préféré !"
+  ]
+}
