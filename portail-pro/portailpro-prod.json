@@ -1,0 +1,10 @@
+{
+  "version": "2.0",
+  "url": "https://dub.sh/ppro20",
+  "changelog": [
+    "• Connexion vérifiée à chaque ouverture, interface limitée hors connexion",
+    "• Ajout des liens “Accueil Urban‘“, “CRIDF“ (MTS) et “Askipa“ (MTS)",
+    "• Connexion à Synapse semi-automatique sur Safari (facultatif, voir tuto)\n",
+    "Profitez-bien de la dernière version de votre raccourci préféré !"
+  ]
+}
