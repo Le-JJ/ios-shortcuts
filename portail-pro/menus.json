@@ -15,5 +15,17 @@
         "https://drive.google.com/uc?id=1iJ-MtI2MOfF_wE2LCNS9-VNYym50uhlB&confirm=t",
         "https://cridf.ovh/",
         "https://askipa.fr/"
-    ]
+    ],
+    "dicomenuSEM": {
+        "Favori": "⭐️ Lien favori",
+        "Menu 1": "📁 Demandes RH",
+        "Menu 2": "📁 Urban’",
+        "Menu 3": "📁 Fichiers",
+        "Menu 4": "📁 Liens utiles",
+        "NouveauDept": "MTS",
+        "Relancer": "🛜 Je suis connecté, relancer le raccourci",
+        "Quitter": "Quitter",
+        "Retour": "⏎  Retour",
+        "Réglages": "⚙️ Réglages"
+    }
 }
