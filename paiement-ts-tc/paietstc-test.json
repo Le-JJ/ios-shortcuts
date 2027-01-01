@@ -1,0 +1,11 @@
+{
+  "version": "2.30",
+  "url": "https://dub.sh/paietstc23",
+  "changelog": [
+    "• MTS : Utilisateurs du raccourci “Calcul TS/TC (retard)”, calculez en un clic le montant des minutes gagnées depuis le début du mois ou de l'année",
+    "• Améliorations structurelles\n",
+    "v2.2",
+    "• Le calcul des montants nets est affiné selon le type de contrat (merci à Martial L.8)\n",
+    "Profitez-bien de la dernière version de votre raccourci préféré !"
+  ]
+}
