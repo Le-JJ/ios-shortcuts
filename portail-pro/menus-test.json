@@ -1,5 +1,5 @@
 {
-    "version": "2",
+    "version": "1",
     "liste1dept": [
         "https://ratp.employee.eu.people-doc.com/request-forms/remboursement-d-un-titre-de-transport",
         "https://ratp.employee.eu.people-doc.com/request-forms/remboursement-transport-copie",
@@ -20,16 +20,14 @@
         "Menu 1 Dept",
         "Menu 2 Dept",
         "Menu 3 Dept",
-        "Menu 4",
-        "Menu 5"
+        "Menu 4"
     ],
     "DicoMenuSEM": {
         "Favori": "⭐️ Titre favori",
         "Menu 1 SEM": "📁 Demandes RH",
         "Menu 2 SEM": "📁 Urban’",
         "Menu 3 SEM": "📁 Fichiers",
-        "Menu 4": "📁 Liens utiles",
-        "Menu 5": "📁 Test",
+        "Menu 4": "📁 Liens utiles"
         "NouveauDept": "MTS",
         "Relancer": "🛜 Je suis connecté, relancer le raccourci",
         "Quitter": "Quitter",
@@ -41,8 +39,7 @@
         "Menu 1 MTS": "📁 Demandes RH",
         "Menu 2 MTS": "📁 MTS",
         "Menu 3 MTS": "📁 Urban’",
-        "Menu 4": "📁 Liens utiles",
-        "Menu 5": "📁 Test",
+        "Menu 4": "📁 Liens utiles"
         "NouveauDept": "SEM",
         "Relancer": "🛜 Je suis connecté, relancer le raccourci",
         "Quitter": "Quitter",
@@ -117,10 +114,5 @@
         "07": {"titre": "CE RATP - Exclusivités", "url": "https://www.ceratp-event.fr/liste"},
         "08": {"titre": "CE RATP - Vacances / Colo / Subventions", "url": "https://www.ceratp-ej.fr/index.php"},
         "09": {"titre": "retour", "url": "2"}
-    },
-    "Menu 5": {
-        "01": {"titre": "Test Google", "url": "https://www.google.fr/"},
-        "02": {"titre": "Test Apple", "url": "https://www.apple.fr"},
-        "03": {"titre": "retour", "url": "2"}
     }
 }
