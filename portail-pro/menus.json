@@ -16,13 +16,25 @@
         "https://cridf.ovh/",
         "https://askipa.fr/"
     ],
-    "dicomenuSEM": {
-        "Favori": "⭐️ Lien favori",
+    "DicoMenuSEM": {
+        "Favori": "⭐️ Titre favori",
         "Menu 1": "📁 Demandes RH",
         "Menu 2": "📁 Urban’",
         "Menu 3": "📁 Fichiers",
         "Menu 4": "📁 Liens utiles",
         "NouveauDept": "MTS",
+        "Relancer": "🛜 Je suis connecté, relancer le raccourci",
+        "Quitter": "Quitter",
+        "Retour": "⏎  Retour",
+        "Réglages": "⚙️ Réglages"
+    },
+    "DicoMenuMTS": {
+        "Favori": "⭐️ Titre favori",
+        "Menu 1": "📁 Demandes RH",
+        "Menu 2": "📁 MTS",
+        "Menu 3": "📁 Urban’",
+        "Menu 4": "📁 Liens utiles",
+        "NouveauDept": "SEM",
         "Relancer": "🛜 Je suis connecté, relancer le raccourci",
         "Quitter": "Quitter",
         "Retour": "⏎  Retour",
