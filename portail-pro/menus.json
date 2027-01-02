@@ -16,12 +16,20 @@
         "https://cridf.ovh/",
         "https://askipa.fr/"
     ],
+    "listemenus": [
+        "Menu 1",
+        "Menu 2",
+        "Menu 3",
+        "Menu 4",
+        "Menu 5"
+    ],
     "DicoMenuSEM": {
         "Favori": "⭐️ Titre favori",
         "Menu 1": "📁 Demandes RH",
         "Menu 2": "📁 Urban’",
         "Menu 3": "📁 Fichiers",
         "Menu 4": "📁 Liens utiles",
+        "Menu 5": "📁 Test",
         "NouveauDept": "MTS",
         "Relancer": "🛜 Je suis connecté, relancer le raccourci",
         "Quitter": "Quitter",
@@ -39,5 +47,77 @@
         "Quitter": "Quitter",
         "Retour": "⏎  Retour",
         "Réglages": "⚙️ Réglages"
+    },
+    "Menu 1 MTS": {
+        "Accueil": "https://ratp.employee.eu.people-doc.com/home",
+        "Volet 3 Arrêt maladie / A.T.": "https://ratp.employee.eu.people-doc.com/request-forms/volet-3-darret-de-travail-en-cas-de-perte-de-loriginal-copie",
+        "Justificatif Enfant malade": "https://ratp.employee.eu.people-doc.com/request-forms/sem-mts-justificatif-pointage-absence-proche-aidant-apa-copie",
+        "Justificatif Proche aidant": "https://ratp.employee.eu.people-doc.com/request-forms/justificatif-ouverture-du-compte-absence-proche-aidant-copie",
+        "Remboursement transport": "https://ratp.employee.eu.people-doc.com/request-forms/remboursement-transport-copie",
+        "Remboursement Navigo annuel": "https://ratp.employee.eu.people-doc.com/request-forms/remboursement-navigo-annuel-copie",
+        "Paiement TS/TC/CCF": "https://ratp.employee.eu.people-doc.com/request-forms/paiement-de-temps-ts-tc-ccf-copieppd",
+        "Paiement 1er mai": "https://ratp.employee.eu.people-doc.com/request-forms/paiement-1er-mai-copie",
+        "Carte de service": "https://ratp.employee.eu.people-doc.com/request-forms/renouvellement-de-ma-carte-de-service-copie",
+        "Décompte de stage": "https://ratp.employee.eu.people-doc.com/request-forms/sem-mts-decompte-de-stage",
+        "Retour": "2"
+    },
+    "Menu 1 SEM": {
+        "Accueil": "https://ratp.employee.eu.people-doc.com/home",
+        "Volet 3 Arrêt maladie / A.T.": "https://ratp.employee.eu.people-doc.com/request-forms/volet-3-darret-de-travail-en-cas-de-perte-de-loriginal-copie",
+        "Justificatif Enfant malade": "https://ratp.employee.eu.people-doc.com/request-forms/sem-mts-justificatif-pointage-absence-proche-aidant-apa-copie",
+        "Justificatif Proche aidant": "https://ratp.employee.eu.people-doc.com/request-forms/justificatif-ouverture-du-compte-absence-proche-aidant-copie",
+        "Remboursement transport": "https://ratp.employee.eu.people-doc.com/request-forms/remboursement-d-un-titre-de-transport",
+        "Paiement TS/TC/CCF": "https://ratp.employee.eu.people-doc.com/request-forms/paiement-de-temps-ts-tc-ccf-copieppd",
+        "Paiement 1er mai": "https://ratp.employee.eu.people-doc.com/request-forms/paiement-1er-mai-copie",
+        "Carte de service": "https://ratp.employee.eu.people-doc.com/request-forms/renouvellement-de-ma-carte-de-service-copie",
+        "Retour": "2"
+    },
+    "Menu 2 MTS": {
+        "SelfService": "https://selfservice.ratp.net/",
+        "Iziform": "https://iziform.ratp.io",
+        "Horaires & trafic": "https://apps.powerapps.com/play/e/default-90501c11-dfc7-4768-8ce2-7590c39184e3/a/0f3a3c81-23af-4fee-848b-2ad5f3617eb6?tenantId=90501c11-dfc7-4768-8ce2-7590c39184e3&hint=5ea40caf-a57c-4a8c-a94e-e5e5ec694c0b&sourcetime=1705046165134",
+        "CRIDF (par Franz P.)": "https://cridf.ovh",
+        "Askipa (par Stéphane O.)": "https://askipa.fr/",
+        "STC 15": "https://drive.google.com/uc?id=16jz1YHJk-N7fc-lcMp1q-RU0B8e3stS2&confirm=t",
+        "Annexes STC 15": "https://drive.google.com/uc?id=1RZhnHiXPgtqchexLfM8etuwRZ7aBFBDP&confirm=t",
+        "Temps de trajet en train": "https://drive.google.com/uc?id=1P4lidgN2W8ZK1Wcbd08gBmcLsdm5jCVP&confirm=t",
+        "Temps de trajet à pied": "https://drive.google.com/uc?id=1iJ-MtI2MOfF_wE2LCNS9-VNYym50uhlB&confirm=t",
+        "Codes de pointage": "https://drive.google.com/uc?id=1rtXipdS-XMvWM0jdKxqOyYoa5pMMB-nS&confirm=t",
+        "Retour": "2"
+    },
+    "Menu 2 SEM": {
+        "Accueil": "https://urbangroup.ratp.net/ratp-group/",
+        "Coppelia": "https://urbangroup.ratp.net/ratp-group/app-coppelia",
+        "Libre-service RH": "https://urbangroup.ratp.net/ratp-group/lsrh",
+        "Guepard": "https://guepard.ratp.net/OTCS/llisapi.dll?func=llworkspace",
+        "Conser (Déclaration de grève)": "https://urbangroup.ratp.net/ratp-group/app-conser",
+        "Retour": "2"
+    },
+    "Menu 3 MTS": {
+        "Accueil": "https://urbangroup.ratp.net/ratp-group/",
+        "Libre-service RH": "https://urbangroup.ratp.net/ratp-group/lsrh",
+        "Guepard": "https://guepard.ratp.net/OTCS/llisapi.dll?func=llworkspace",
+        "Conser (Déclaration de grève)": "https://urbangroup.ratp.net/ratp-group/app-conser",
+        "Retour": "2"
+    },
+    "Menu 3 SEM": {
+        "Conditions d’utilisation du personnel": "https://drive.google.com/uc?id=1bQ1fT9Y1ThNFmrYPLGPhqOhGyyIcTGmf&confirm=t",
+        "Temps de trajet en train": "https://drive.google.com/uc?id=1P4lidgN2W8ZK1Wcbd08gBmcLsdm5jCVP&confirm=t",
+        "Codes de pointage": "https://drive.google.com/uc?id=1rtXipdS-XMvWM0jdKxqOyYoa5pMMB-nS&confirm=t",
+        "Retour": "2"
+    },
+    "Menu 4": {
+        "CCAS RATP - Accueil": "https://www.ccas-ratp.fr/",
+        "CCAS RATP - 📞 Appeler": "+33158760334",
+        "Mutuelle RATP - Accueil": "https://m.mutuelleratp.fr/espace-adherent/landing_page/",
+        "Mutuelle RATP - Tableau des prestations": "https://drive.google.com/uc?id=1PsLwmWk6wdXF8xvuUh2oqv8mMLVFBRmo&confirm=t",
+        "Mutuelle RATP - 📞 Appeler": "+33969391170",
+        "CE RATP - Accueil": "https://www.ceratp.fr/home",
+        "CE RATP - Exclusivités": "https://www.ceratp-event.fr/liste",
+        "CE RATP - Vacances / Colo / Subventions": "https://www.ceratp-ej.fr/index.php",
+        "Retour": "2"
+    },
+    "Menu 5": {
+        "Test Google": "https://www.google.fr/"
     }
 }
