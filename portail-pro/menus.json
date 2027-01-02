@@ -60,7 +60,7 @@
         "Paiement 1er mai": "https://ratp.employee.eu.people-doc.com/request-forms/paiement-1er-mai-copie",
         "Carte de service": "https://ratp.employee.eu.people-doc.com/request-forms/renouvellement-de-ma-carte-de-service-copie",
         "Décompte de stage": "https://ratp.employee.eu.people-doc.com/request-forms/sem-mts-decompte-de-stage",
-        "Retour": "2"
+        "retour": "2"
     },
     "Menu 1 SEM": {
         "Accueil": "https://ratp.employee.eu.people-doc.com/home",
@@ -71,7 +71,7 @@
         "Paiement TS/TC/CCF": "https://ratp.employee.eu.people-doc.com/request-forms/paiement-de-temps-ts-tc-ccf-copieppd",
         "Paiement 1er mai": "https://ratp.employee.eu.people-doc.com/request-forms/paiement-1er-mai-copie",
         "Carte de service": "https://ratp.employee.eu.people-doc.com/request-forms/renouvellement-de-ma-carte-de-service-copie",
-        "Retour": "2"
+        "retour": "2"
     },
     "Menu 2 MTS": {
         "SelfService": "https://selfservice.ratp.net/",
@@ -84,7 +84,7 @@
         "Temps de trajet en train": "https://drive.google.com/uc?id=1P4lidgN2W8ZK1Wcbd08gBmcLsdm5jCVP&confirm=t",
         "Temps de trajet à pied": "https://drive.google.com/uc?id=1iJ-MtI2MOfF_wE2LCNS9-VNYym50uhlB&confirm=t",
         "Codes de pointage": "https://drive.google.com/uc?id=1rtXipdS-XMvWM0jdKxqOyYoa5pMMB-nS&confirm=t",
-        "Retour": "2"
+        "retour": "2"
     },
     "Menu 2 SEM": {
         "Accueil": "https://urbangroup.ratp.net/ratp-group/",
@@ -92,20 +92,20 @@
         "Libre-service RH": "https://urbangroup.ratp.net/ratp-group/lsrh",
         "Guepard": "https://guepard.ratp.net/OTCS/llisapi.dll?func=llworkspace",
         "Conser (Déclaration de grève)": "https://urbangroup.ratp.net/ratp-group/app-conser",
-        "Retour": "2"
+        "retour": "2"
     },
     "Menu 3 MTS": {
         "Accueil": "https://urbangroup.ratp.net/ratp-group/",
         "Libre-service RH": "https://urbangroup.ratp.net/ratp-group/lsrh",
         "Guepard": "https://guepard.ratp.net/OTCS/llisapi.dll?func=llworkspace",
         "Conser (Déclaration de grève)": "https://urbangroup.ratp.net/ratp-group/app-conser",
-        "Retour": "2"
+        "retour": "2"
     },
     "Menu 3 SEM": {
         "Conditions d’utilisation du personnel": "https://drive.google.com/uc?id=1bQ1fT9Y1ThNFmrYPLGPhqOhGyyIcTGmf&confirm=t",
         "Temps de trajet en train": "https://drive.google.com/uc?id=1P4lidgN2W8ZK1Wcbd08gBmcLsdm5jCVP&confirm=t",
         "Codes de pointage": "https://drive.google.com/uc?id=1rtXipdS-XMvWM0jdKxqOyYoa5pMMB-nS&confirm=t",
-        "Retour": "2"
+        "retour": "2"
     },
     "Menu 4": {
         "CCAS RATP - Accueil": "https://www.ccas-ratp.fr/",
@@ -116,9 +116,10 @@
         "CE RATP - Accueil": "https://www.ceratp.fr/home",
         "CE RATP - Exclusivités": "https://www.ceratp-event.fr/liste",
         "CE RATP - Vacances / Colo / Subventions": "https://www.ceratp-ej.fr/index.php",
-        "Retour": "2"
+        "retour": "2"
     },
     "Menu 5": {
-        "Test Google": "https://www.google.fr/"
+        "Test Google": "https://www.google.fr/",
+        "retour": "2"
     }
 }
